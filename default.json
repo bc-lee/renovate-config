@@ -9,5 +9,12 @@
   "configMigration": true,
   "vulnerabilityAlerts": {
     "enabled": true
-  }
+  },
+  "packageRules": [
+    {
+      "description": "Skip the BCR release age check until BCR release timestamps are available in Mend Renovate (https://github.com/renovatebot/renovate/issues/43034).",
+      "matchDatasources": ["bazel"],
+      "minimumReleaseAge": null
+    }
+  ]
 }
